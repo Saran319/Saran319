@@ -36,7 +36,7 @@ available_from: 2027-04
 | Project | What it does | Stack |
 |---|---|---|
 | **HalluGuard v4** · *EPITA* | Detects LLM hallucinations: an NLI pipeline checks each claim of an answer against its sources. Served through a REST API, a Streamlit UI and a Slack bot, deployed on Hugging Face Spaces. Test suite grown from **207 → 273+** automated tests, 6 bugs fixed after an AI-assisted code audit. | Python · NLI · Streamlit · Hugging Face |
-| **AuRAG** · *Master's thesis* | Question answering over meeting audio. Hybrid RAG (**FAISS + BM25 + reciprocal rank fusion**) with ASR, speaker diarization and PII redaction; studies how transcription noise propagates into retrieval quality. | FAISS · BM25 · FastAPI · React |
+| [**AuRAG**](https://github.com/Saran319/AuRAG-Privacy-Preserving-Audio-RAG-and-Meeting-Intelligence-Platform) · *Master's thesis* | Question answering over meeting audio. Hybrid RAG (**FAISS + BM25 + reciprocal rank fusion**) with ASR, speaker diarization and PII redaction; studies how transcription noise propagates into retrieval quality. | FAISS · BM25 · FastAPI · React |
 | **Nyaya AI** · *EPITA* | Multi-agent legal assistant for Indian law: agents split retrieval and drafting, with BM25/TF-IDF search and Groq-hosted LLMs behind a JWT-secured API. | FastAPI · JWT · SQLite · Groq |
 
 ### 📊 Data & ML projects
@@ -46,6 +46,7 @@ available_from: 2027-04
 | [**fraud-detection**](https://github.com/Saran319/fraud-detection) | Explainable two-layer fraud detection (Isolation Forest + Random Forest) on 20,000+ transactions, **~90% accuracy**, with an XAI engine that writes human-readable justifications for investigators |
 | [**market-demand-forecaster**](https://github.com/Saran319/market-demand-forecaster) | Self-learning time-series forecaster, **~85% accuracy** across 10 product categories; auto-exports 6-month forecasts to Power BI for inventory and pricing |
 | [**user-behavior-analytics**](https://github.com/Saran319/user-behavior-analytics) | Product analytics over 50,000+ user records: cohort retention, MAU, churn, ARPU and MRR, surfacing drop-off patterns |
+| [**washington-ev-adoption-bi-analysis**](https://github.com/Saran319/washington-ev-adoption-bi-analysis) | End-to-end BI analysis of 287K+ EV registrations in Washington State with Tableau, a Snowflake schema and LOD calculations |
 | [**french-retail-sales**](https://github.com/Saran319/french-retail-sales) | Retail intelligence across 13 French regions and 8 categories from INSEE / data.gouv.fr data: 8 KPIs in Power BI, 3 high-opportunity segments identified |
 
 ### 📄 Publications
