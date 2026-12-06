@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0d12,55:2f4fe6,100:ff5a36&height=190&section=header&text=Lakshithsaran%20Balakumar&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Data%20%26%20AI%20Engineer%20%C2%B7%20RAG%20%C2%B7%20LLM%20agents%20%C2%B7%20data%20pipelines&descSize=16&descAlignY=58" width="100%" alt="Lakshithsaran Balakumar, Data & AI Engineer"/>
+<img src="./banner.svg" width="100%" alt="Lakshithsaran Balakumar, Data &amp; AI Engineer"/>
 
 <a href="https://saran319.github.io"><img src="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=500&size=18&duration=2800&pause=900&color=FF5A36&center=true&vCenter=true&width=640&lines=I+build+RAG+and+agent+systems+that+check+their+own+answers.;Hybrid+retrieval%3A+FAISS+%2B+BM25+%2B+rank+fusion.;LLM+evaluation+with+NLI+%C2%B7+273%2B+automated+tests.;Data+pipelines+%E2%86%92+KPIs+%E2%86%92+dashboards+people+trust." alt="Typing intro"/></a>
 
@@ -108,25 +108,10 @@ available_from: 2027-04
 
 ---
 
-### 📈 GitHub activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Saran319&show_icons=true&hide_border=true&bg_color=0b0d12&title_color=ff5a36&icon_color=4a6bff&text_color=e7eaf2&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saran319&layout=compact&hide_border=true&bg_color=0b0d12&title_color=ff5a36&text_color=e7eaf2&langs_count=6" alt="Top languages"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Saran319&bg_color=0b0d12&color=e7eaf2&line=ff5a36&point=4a6bff&area=true&area_color=4a6bff&hide_border=true" width="100%" alt="Contribution graph"/>
-
-</div>
-
----
 
 <div align="center">
 
 **Currently:** turning data into KPIs at Redion · finishing my MSc at EPITA · shipping RAG and evaluation tooling on the side
 
 <sub>Ask me about hybrid retrieval, hallucination detection, or how to make a dashboard people actually open.</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff5a36,45:2f4fe6,100:0b0d12&height=110&section=footer" width="100%" alt=""/>
-
 </div>
